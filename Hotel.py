@@ -1,7 +1,7 @@
 
 print("===== HOTEL MANAGEMENT SYSTEM =====")
 
-rooms = 10
+rooms = 15
 customers = []
 
 while True:
